@@ -1,0 +1,14 @@
+
+"C:\Program Files\Git\usr\bin\openssl" version
+
+
+# 개인키 생성
+openssl genrsa -out private.pem 2048
+"C:\Program Files\Git\usr\bin\openssl" genrsa -out .\private.pem 2048
+
+# 공개키 추출
+openssl rsa -in private.pem -pubout -out public.pem
+"C:\Program Files\Git\usr\bin\openssl" rsa -in .\private.pem -pubout -out .\public.pem
+
+
+
